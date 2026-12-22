@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<title>MASHA, issue one</title>
+<meta name="description" content="Only one copy exists.">
+<meta property="og:title" content="MASHA, issue one">
+<meta property="og:description" content="Only one copy exists. It is yours.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://johnolir.github.io/issue-one-7342c56e/img/share.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32'/><text x='16' y='24' font-size='24' font-family='Georgia' fill='white' text-anchor='middle'>M</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Playfair+Display:wght@700&family=Golos+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="home">
+  <header class="cover" id="cover">
+    <div class="photo cover-photo"><img class="bw" src="img/cover.webp" alt=""><img class="col" src="img/cover.webp" alt=""></div>
+    <h1>MASHA</h1>
+    <ul class="lines">
+      <li><a href="#ideas"><b><span data-count></span> ways to make your own money</b>Each one explained from the first hour</a></li>
+      <li><a href="#cards"><b>The red flag card game</b>Your favourite psychology, now a party</a></li>
+      <li><a href="#hotels"><b>Sleep in hotels, film them</b>First for the nights, later maybe for money</a></li>
+      <li><a href="#life"><b>Things to try just for you</b>Not for money</a></li>
+    </ul>
+    <p class="issue">Issue one. Only one copy exists.</p>
+  </header>
+
+  <section class="letter">
+    <h2>Everything here comes from what you wrote.</h2>
+    <div>
+      <p>You made a list of what you like, what you are good at and what you want. This is the answer to it. Real ideas, with prices, steps and examples.</p>
+      <p>The magazine is black and white. <strong>When you choose something, it turns to colour.</strong> You do not have to be sure. Choose what makes you curious, then press send at the end.</p>
+      <p>After that, the next issue is about what you chose.</p>
+      <p class="sign">Krikri</p>
+    </div>
+  </section>
+
+  <section id="ideas">
+    <div class="head"><h2>Ways to make your own money</h2>
+      <p>Open one to read it. Press the plus to choose it.</p></div>
+    <div class="filters" role="group" aria-label="Show ideas"></div>
+    <ul class="wall" id="wall"></ul>
+  </section>
+
+  <section id="time" class="dark">
+    <div class="head"><h2>When the first money can come</h2>
+      <p>The bar shows from the fastest to the slowest first payment. On the right, one modest example month once it has started. Estimates, not promises.</p></div>
+    <div class="chart" id="chart"></div>
+  </section>
+
+  <section id="small">
+    <div class="head"><h2>Small strange ones</h2><p>Each one can start this weekend. Tick what makes you smile.</p></div>
+    <ul class="ticks" data-list="small"></ul>
+  </section>
+
+  <section id="life" class="life">
+    <div class="photo life-photo"><img class="bw" src="img/life.webp" alt="A woman dancing in front of a window" loading="lazy"><img class="col" src="img/life.webp" alt="" loading="lazy"></div>
+    <div><div class="head"><h2>Just for your life</h2><p>None of this has to pay. Take two or three.</p></div>
+    <ul class="ticks" data-list="life"></ul></div>
+  </section>
+
+  <section id="choices">
+    <div class="head"><h2>Your choices</h2><p id="choices-intro"></p></div>
+    <div id="choices-body"></div>
+    <label for="note">Anything you want to add? Something you hated, something that is missing?</label>
+    <textarea id="note" rows="3" maxlength="600"></textarea>
+    <div class="send">
+      <button class="big" id="send">Send my choices</button>
+      <button class="plain" id="copy">Copy them</button>
+      <span id="sent" role="status"></span>
+    </div>
+  </section>
+
+  <footer>
+    <p>Prices come from the pages linked in each idea, read in December 2026. When we found no price, it says estimate. Before a first invoice, check how to register in your country.</p>
+    <p>Photos from Unsplash: <span id="credits"></span>.</p>
+  </footer>
+</main>
+
+<main id="idea" hidden></main>
+
+<a id="bar" href="#choices" hidden></a>
+
+<script src="ideas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
